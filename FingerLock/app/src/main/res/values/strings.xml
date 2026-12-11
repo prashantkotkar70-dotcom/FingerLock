@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FingerLock</string>
+
+    <!-- Lock screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="unlock_your_device">Unlock Your Device</string>
+    <string name="hint_touch_sensor">Touch the fingerprint sensor</string>
+    <string name="hint_enter_credential">Enter your device PIN / password</string>
+    <string name="use_pin_password">Use PIN / Password</string>
+    <string name="cancel">Cancel</string>
+    <string name="fp_not_recognized">Fingerprint Not Recognized</string>
+    <string name="fp_verified">Fingerprint Verified</string>
+    <string name="device_verified">Device Credential Verified</string>
+    <string name="auth_cancelled">Authentication cancelled. Tap the scanner to try again.</string>
+    <string name="scanner_description">Fingerprint scanner. Tap to start authentication.</string>
+
+    <!-- System prompt text -->
+    <string name="prompt_title">Unlock FingerLock</string>
+    <string name="prompt_subtitle">Verify it\'s you</string>
+    <string name="prompt_credential_subtitle">Use your phone PIN, pattern or password</string>
+
+    <!-- Errors -->
+    <string name="err_lockout">Too many attempts. Wait a moment or use PIN / Password.</string>
+    <string name="err_lockout_permanent">Fingerprint is locked. Use PIN / Password to continue.</string>
+    <string name="err_timeout">Authentication timed out. Tap the scanner to try again.</string>
+    <string name="err_no_hw">This device has no fingerprint sensor.</string>
+    <string name="err_no_enrolled">No fingerprint is enrolled. Add one in Android Settings.</string>
+    <string name="err_hw_unavailable">Fingerprint hardware is unavailable right now.</string>
+    <string name="err_not_secure">No PIN, pattern or password is set on this phone. Set one in Android Settings.</string>
+    <string name="err_update_required">A security update is required before biometrics can be used.</string>
+    <string name="err_unsupported">Fingerprint authentication is not supported on this device.</string>
+    <string name="err_disabled">This authentication method is turned off in Settings.</string>
+    <string name="err_generic">Authentication failed. Tap the scanner to try again.</string>
+
+    <!-- Main -->
+    <string name="main_title">FingerLock</string>
+    <string name="main_subtitle">Custom lock interface protected by real Android authentication</string>
+    <string name="status_section">Device status</string>
+    <string name="status_fingerprint">Fingerprint: %1$s</string>
+    <string name="status_device_lock">Phone PIN / password: %1$s</string>
+    <string name="status_lock_interface">Lock interface: %1$s</string>
+    <string name="status_ready">ready</string>
+    <string name="status_configured">configured</string>
+    <string name="status_not_configured">not configured</string>
+    <string name="status_enabled">enabled</string>
+    <string name="status_disabled">disabled</string>
+    <string name="status_no_hw">no sensor</string>
+    <string name="status_no_enrolled">no fingerprint enrolled</string>
+    <string name="status_hw_unavailable">hardware unavailable</string>
+    <string name="status_update_required">security update required</string>
+    <string name="status_unsupported">not supported</string>
+    <string name="status_unknown">unknown</string>
+    <string name="warn_nothing_usable">Neither a fingerprint nor a phone PIN/password is available, so the app cannot lock itself. Set up a screen lock in Android Settings.</string>
+    <string name="btn_lock_now">Lock now</string>
+    <string name="btn_settings">Settings</string>
+    <string name="android_restriction_note">Important: Android does not allow a normal app to replace the system lock screen or unlock the phone. This is an app-level lock: it protects this app, and it closes only after Android itself confirms your fingerprint or phone PIN/password.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="sec_general">General</string>
+    <string name="sec_authentication">Authentication</string>
+    <string name="sec_appearance">Appearance &amp; feedback</string>
+    <string name="sec_about">App information</string>
+    <string name="set_lock_enabled">Enable custom lock interface</string>
+    <string name="set_lock_enabled_desc">Ask for authentication whenever the app is opened or returns from the background.</string>
+    <string name="set_fingerprint">Fingerprint authentication</string>
+    <string name="set_fingerprint_desc">Use the fingerprints registered in Android Settings.</string>
+    <string name="set_credential">Device PIN / password authentication</string>
+    <string name="set_credential_desc">Use the PIN, pattern or password already set on this phone.</string>
+    <string name="set_vibrate">Vibrate on failure</string>
+    <string name="set_success_anim">Success animation</string>
+    <string name="set_amoled">Dark AMOLED theme</string>
+    <string name="set_amoled_desc">Pure black background. Off uses a soft dark grey.</string>
+    <string name="set_show_clock">Show clock and date</string>
+    <string name="keep_one_method">At least one authentication method must stay enabled.</string>
+    <string name="about_text">FingerLock %1$s\nAndroid %2$s (API %3$d)\n\nAuthentication is performed only by Android (BiometricPrompt / device credential screen). The app never sees, stores or imitates your fingerprint, PIN, pattern or password.\n\nLimits: Android does not let normal apps replace the system lock screen or unlock the phone, and BiometricPrompt cannot be restricted to fingerprint only if the phone also has strong face unlock.</string>
+</resources>
